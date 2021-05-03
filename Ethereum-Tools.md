@@ -1,1 +1,32 @@
-Tools
+https://vfat.tools/
+
+### Insurance
+
+https://app.nexusmutual.io/
+
+# Wallet Tools
+
+https://app.defisaver.com/
+
+https://defi.instadapp.io/
+
+https://zapper.fi/
+
+https://app.zerion.io/
+
+https://flashbots.tools/
+
+# LP Tool
+
+https://defiyield.info/advanced-impermanent-loss-calculator
+
+https://www.liquidityfolio.com/
+
+https://apy.vision/
+
+https://pools.vision/ - Balancer Pools
+
+https://croco.finance/
+
+https://info.uniswap.org/home
+
