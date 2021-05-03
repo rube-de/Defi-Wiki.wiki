@@ -34,3 +34,8 @@ https://croco.finance/
 
 https://info.uniswap.org/home
 
+### Other
+https://www.dextools.io/app/
+
+https://ethgasstation.info/
+
