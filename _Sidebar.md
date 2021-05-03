@@ -1,4 +1,4 @@
-Ethereum
-BSC
-Polygon
-Solana
+* Ethereum
+* BSC
+* Polygon
+* Solana
