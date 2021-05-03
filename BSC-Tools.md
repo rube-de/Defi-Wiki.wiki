@@ -3,6 +3,7 @@
 ### Aggregator
 * https://autofarm.network/
 * https://app.beefy.finance/
+* https://app.acryptos.com/
 
 
 ### Stats
