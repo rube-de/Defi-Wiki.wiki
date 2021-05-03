@@ -4,7 +4,7 @@ https://vfat.tools/
 
 https://app.nexusmutual.io/
 
-# Wallet Tools
+### Wallet Tools
 
 https://app.defisaver.com/
 
@@ -16,7 +16,7 @@ https://app.zerion.io/
 
 https://flashbots.tools/
 
-# LP Tool
+### LP Tool
 
 https://defiyield.info/advanced-impermanent-loss-calculator
 
