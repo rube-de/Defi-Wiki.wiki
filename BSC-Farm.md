@@ -1,3 +1,2 @@
-https://pancakebunny.finance/pool
-
-https://ellipsis.finance/
+* https://pancakebunny.finance/pool
+* https://ellipsis.finance/
