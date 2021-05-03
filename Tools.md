@@ -17,3 +17,4 @@ https://rugscreen.com/
 * https://www.liquidityfolio.com/
 * https://croco.finance/
 * https://zapper.fi/
+* https://defi-lab.xyz/
