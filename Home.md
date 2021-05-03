@@ -1,4 +1,4 @@
-Welcome to the Defi-Wiki wiki!
+Welcome to the Defi-Wiki!
 
 * [[Ethereum|Ethereum]]
   * [[Tools|Ethereum-Tools]]
