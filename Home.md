@@ -15,3 +15,6 @@ Welcome to the Defi-Wiki!
   * [[LP-Mining|Polygon-LP-Mining]]
 * [[Solana|Solana]]
 * [[Multi-Chain-Tools|Tools]]
+* [[Private Sale Groups|Private-Sale-Groups]]
+* [[Upcoming Projects|Upcoming-Projects]]
+* [[Interesting Gems|Interesting-Gems]]
