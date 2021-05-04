@@ -2,6 +2,7 @@
   * [[Tools|Ethereum-Tools]]
   * [[Farm|Ethereum-Farm]]
   * [[LP-Mining|Ethereum-LP-Mining]]
+  * [[LP-Fee|Ethereum-LP-Fees]]
 * [[BSC|BSC]]
   * [[Tools|BSC-Tools]]
   * [[Farm|BSC-Farm]]
