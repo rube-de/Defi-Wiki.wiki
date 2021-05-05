@@ -10,6 +10,7 @@
 
 ### Farm Aggregator
 * https://polygon.beefy.finance/
+* https://adamant.finance/
 
 ### Dapp Wallet
 * https://defi.instadapp.io/aave-polygon
