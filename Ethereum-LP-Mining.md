@@ -4,4 +4,4 @@
 * https://incentives.epns.io/ - 230% APR
 * https://defiwizard.xyz/daoventures/staking - 265% APY
 * https://kine.finance/farming - 33%
-* https://staking.mobifi.io/ - 300% APD
+* https://staking.mobifi.io/ - 300% APY
