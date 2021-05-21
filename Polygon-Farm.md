@@ -9,6 +9,4 @@
 ### Degen (Risky)
 
 * https://hawkdex.com/#/stake
-* https://polyfox.finance/
-* https://polycat.finance/
 * https://polycat.finance/
