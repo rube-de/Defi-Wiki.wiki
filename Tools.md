@@ -7,5 +7,5 @@
 
 ### Ramps
 
-https://global.transak.com/
-https://ramp.network/
+* https://global.transak.com/
+* https://ramp.network/
