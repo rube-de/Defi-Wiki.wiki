@@ -9,3 +9,8 @@
 
 * https://global.transak.com/
 * https://ramp.network/
+
+### Bridges
+* https://www.xpollinate.io/
+* https://www.binance.org/en/bridge
+* https://multichain.xyz/
