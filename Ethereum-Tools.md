@@ -23,6 +23,8 @@
 * https://trackavault.com/ - yearn
 * https://croco.finance/
 * https://info.uniswap.org/home
+* https://uniswapv3.flipsidecrypto.com/
+* https://defi-lab.xyz/uniswapv3simulator
 
 ### Other
 * https://www.dextools.io/app/
