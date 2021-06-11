@@ -14,3 +14,5 @@
 * https://www.xpollinate.io/
 * https://www.binance.org/en/bridge
 * https://multichain.xyz/
+* https://bridge.orbitchain.io/
+* https://evodefi.com/bridge
